@@ -2,8 +2,6 @@
 
 import { Section } from '@/components/ui/Section'
 import { ImpactCalculator } from '@/components/donate/ImpactCalculator'
-import { FundingProgress } from '@/components/donate/FundingProgress'
-import { WaterDropTree } from '@/components/donate/WaterDropTree'
 import { DonationOptions } from '@/components/donate/DonationOptions'
 import { DonationForm } from '@/components/donate/DonationForm'
 import { Button } from '@/components/ui/Button'
@@ -38,13 +36,6 @@ export default function SpendenPage() {
       </Section>
 
       <Section>
-        <div className="grid gap-10 lg:grid-cols-2">
-          <FundingProgress />
-          <WaterDropTree />
-        </div>
-      </Section>
-
-      <Section background="light">
         <div className="mx-auto max-w-2xl">
           <DonationForm />
         </div>
